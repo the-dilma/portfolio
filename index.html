@@ -116,6 +116,7 @@
   .shots img{width:100%;height:110px;object-fit:cover}
   .shots span{display:block;font-size:12px;color:var(--muted);padding:6px 8px}
   .shots img.top{object-position:top}
+  .shots.two,.grid .shots{grid-template-columns:repeat(2,1fr)}
   .media2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 4px}
   .media2 button{all:unset;cursor:zoom-in;display:block;border-radius:10px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
   .media2 button:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
@@ -294,9 +295,13 @@
 
       <div class="item c-teal">
         <h3>Project Nightlock</h3>
-        <p class="meta">NASA Space Apps Challenge 2026 · team</p>
-        <p>A web app idea in the spirit of the blink comparator that found Pluto. It compares two SPHEREx infrared images of the same patch of sky, taken months apart, so anyone can spot what moved: asteroids, comets or brown dwarfs.</p>
-        <p class="role"><b>My role:</b> software side of the project, contributing to the web app and gathering the SPHEREx data from NASA's IRSA archive.</p>
+        <p class="meta">NASA Space Apps Challenge 2026 · team of 5</p>
+        <p>A web tool inspired by the blink comparator that found Pluto. It shows NASA SPHEREx infrared images of the same patch of sky in date order, so anyone can see what moves or changes, like nearby stars and brown dwarfs.</p>
+        <p class="role"><b>My role:</b> built the Sky Explorer's blink view, which flips between aligned images so anything that moved jumps out. I also built the blog and team pages of the NightLock website, and gathered SPHEREx data from NASA's IRSA archive.</p>
+        <div class="shots two">
+          <button type="button"><img src="images/projects/nightlock-sky-explorer.jpg" alt="NightLock Sky Explorer: sky map with targets and a SPHEREx image panel" loading="lazy" width="1400" height="599"><span>Sky Explorer</span></button>
+          <button type="button"><img class="top" src="images/projects/nightlock-blog.jpg" alt="NightLock website blog page, Stories from the sky" loading="lazy" width="1400" height="809"><span>Blog page</span></button>
+        </div>
         <div class="tags"><span class="tag">SPHEREx</span><span class="tag">FITS data</span><span class="tag">Astronomy</span><span class="tag">Web</span></div>
       </div>
 
